@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tabu Master - The ultimate word guessing game. Form teams and master the art of describing words without using forbidden terms!">
+    <meta name="keywords" content="tabu, word game, party game, mobile game, guessing game">
+    <meta name="author" content="Tabu Master">
+    <title>Tabu Master - Guess & Win</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">🎮</div>
+                    <div class="logo-text">
+                        <h1>Tabu Master</h1>
+                        <p>Guess & Win</p>
+                    </div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="privacy-policy.html">Privacy</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container fade-in-up">
+            <h2>🎯 Master the Art of Word Guessing</h2>
+            <p>Form teams, describe words, and avoid forbidden terms. The ultimate party game is here!</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary">
+                    🍎 Download on App Store
+                </a>
+                <a href="#" class="btn btn-primary">
+                    🤖 Get it on Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">✨ Amazing Features</h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">👥</div>
+                    <h3>Team-Based Gameplay</h3>
+                    <p>Form 2 or more teams and compete to guess the most words. Perfect for parties and family gatherings!</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">⚙️</div>
+                    <h3>Customizable Settings</h3>
+                    <p>Adjust round duration (30s-120s), score limits (25-100), pass limits, and combo multipliers to match your play style.</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🎴</div>
+                    <h3>Rich Card Database</h3>
+                    <p>200+ carefully curated cards with multiple categories and difficulty levels. Always fresh and challenging!</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">📱</div>
+                    <h3>Offline Support</h3>
+                    <p>Cards are cached locally, so you can play anywhere without an internet connection.</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Beautiful Design</h3>
+                    <p>Candy-themed interface with vibrant colors, smooth animations, and delightful interactions.</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🔊</div>
+                    <h3>Sound & Haptics</h3>
+                    <p>Immersive audio feedback and haptic vibrations for an engaging gameplay experience.</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🌍</div>
+                    <h3>Multi-Language</h3>
+                    <p>Play in English, Turkish, Spanish, French, or German. More languages coming soon!</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Combo Scoring</h3>
+                    <p>Build combos by guessing cards in a row to earn double or triple points!</p>
+                </div>
+
+                <div class="feature-card fade-in-up">
+                    <div class="feature-icon">🚫</div>
+                    <h3>Ad-Free Option</h3>
+                    <p>Enjoy an uninterrupted experience with our one-time ad removal purchase.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="hero">
+        <div class="container">
+            <h2>📲 Get Started Today!</h2>
+            <p>Download Tabu Master now and start having fun with your friends and family.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary">
+                    🍎 App Store
+                </a>
+                <a href="#" class="btn btn-primary">
+                    🤖 Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="mailto:support@tabumaster.com">Contact</a>
+            </div>
+            <p class="copyright">© 2025 Tabu Master. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
