@@ -1,6 +1,6 @@
-# Tabu Master Website
+# Forbidden Words Website
 
-This is the official website for Tabu Master mobile app, hosted on GitHub Pages at `https://lkmcelik.github.io/tabumaster`
+This is the official website for Forbidden Words mobile app, hosted on GitHub Pages at `https://lkmcelik.github.io/forbiddenwords`
 
 ## 📁 Files
 
@@ -15,14 +15,14 @@ This is the official website for Tabu Master mobile app, hosted on GitHub Pages 
 
 1. Go to [GitHub](https://github.com) and sign in
 2. Click the "+" icon in the top-right corner → "New repository"
-3. Repository name: `tabumaster`
+3. Repository name: `forbiddenwords`
 4. Set to **Public**
 5. Do NOT initialize with README (we already have one)
 6. Click "Create repository"
 
 ### Step 2: Initialize Git and Push
 
-Open Terminal in the `tabumaster-website` folder and run:
+Open Terminal in the `forbiddenwords-website` folder and run:
 
 ```bash
 # Initialize git repository
@@ -35,7 +35,7 @@ git add .
 git commit -m "Initial website commit"
 
 # Add remote (replace with your GitHub username if different)
-git remote add origin https://github.com/lkmcelik/tabumaster.git
+git remote add origin https://github.com/lkmcelik/forbiddenwords.git
 
 # Push to GitHub
 git branch -M main
@@ -44,7 +44,7 @@ git push -u origin main
 
 ### Step 3: Enable GitHub Pages
 
-1. Go to your repository on GitHub: `https://github.com/lkmcelik/tabumaster`
+1. Go to your repository on GitHub: `https://github.com/lkmcelik/forbiddenwords`
 2. Click **Settings** (top menu)
 3. Click **Pages** (left sidebar)
 4. Under "Source":
@@ -56,21 +56,21 @@ git push -u origin main
 ### Step 4: Wait for Deployment
 
 - GitHub will build and deploy your site (takes 1-2 minutes)
-- Once ready, you'll see: "Your site is live at `https://lkmcelik.github.io/tabumaster/`"
+- Once ready, you'll see: "Your site is live at `https://lkmcelik.github.io/forbiddenwords/`"
 - Click the URL to verify
 
 ## 🔗 URLs
 
 After deployment, these URLs will be available:
 
-- **Homepage:** `https://lkmcelik.github.io/tabumaster/`
-- **Privacy Policy:** `https://lkmcelik.github.io/tabumaster/privacy-policy.html`
+- **Homepage:** `https://lkmcelik.github.io/forbiddenwords/`
+- **Privacy Policy:** `https://lkmcelik.github.io/forbiddenwords/privacy-policy.html`
 
 ## 📱 Update App Code
 
 After your website is live, update the privacy policy URL in your app:
 
-**File:** `tabu-app/src/screens/SettingsScreen.tsx`
+**File:** `src/screens/SettingsScreen.tsx`
 
 **Line 53:** Change from:
 ```javascript
@@ -79,7 +79,7 @@ const privacyUrl = 'https://your-website.com/privacy-policy';
 
 To:
 ```javascript
-const privacyUrl = 'https://lkmcelik.github.io/tabumaster/privacy-policy.html';
+const privacyUrl = 'https://lkmcelik.github.io/forbiddenwords/privacy-policy.html';
 ```
 
 ## ✏️ Customization
@@ -87,7 +87,7 @@ const privacyUrl = 'https://lkmcelik.github.io/tabumaster/privacy-policy.html';
 ### Update Contact Email
 
 Before publishing, update the contact email in:
-- `privacy-policy.html` - Line with `support@tabumaster.com`
+- `privacy-policy.html` - Line with `support@forbiddenwords.com`
 - `index.html` - Footer link
 
 ### Add App Store Links
@@ -131,7 +131,7 @@ GitHub Pages will automatically rebuild and deploy your changes (1-2 minutes).
 
 Before submitting your app to stores:
 
-- [ ] Website is live at `https://lkmcelik.github.io/tabumaster/`
+- [ ] Website is live at `https://lkmcelik.github.io/forbiddenwords/`
 - [ ] Privacy policy is accessible
 - [ ] Contact email is updated in privacy policy
 - [ ] App code updated with correct privacy URL
@@ -149,7 +149,7 @@ Before submitting your app to stores:
 ## 📞 Support
 
 For questions or issues:
-- Update `support@tabumaster.com` to your actual email
+- Update `support@forbiddenwords.com` to your actual email
 - Or add a contact form to the website
 
 ---
