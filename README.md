@@ -87,7 +87,7 @@ const privacyUrl = 'https://lkmcelik.github.io/forbiddenwords/privacy-policy.htm
 ### Update Contact Email
 
 Before publishing, update the contact email in:
-- `privacy-policy.html` - Line with `support@forbiddenwords.com`
+- `privacy-policy.html` - Line with `lkmcelik@hotmail.com`
 - `index.html` - Footer link
 
 ### Add App Store Links
@@ -149,7 +149,7 @@ Before submitting your app to stores:
 ## 📞 Support
 
 For questions or issues:
-- Update `support@forbiddenwords.com` to your actual email
+- Update `lkmcelik@hotmail.com` to your actual email
 - Or add a contact form to the website
 
 ---
