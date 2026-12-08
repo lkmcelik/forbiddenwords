@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Forbidden Words</title>
+    <meta name="description" content="Download Forbidden Words - Guess & Win, the team word guessing party game.">
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <script>
+        // One link for every phone: the app's share QR code points here.
+        var APP_STORE = 'https://apps.apple.com/app/id6753362401';
+        var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=lkmcelik.tabumaster';
+        // Set to true once the app is public on Google Play (closed testing until then).
+        var PLAY_PUBLIC = false;
+
+        var ua = navigator.userAgent;
+        var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+        var isAndroid = /Android/.test(ua);
+        if (isIOS) {
+            location.replace(APP_STORE);
+        } else if (isAndroid && PLAY_PUBLIC) {
+            location.replace(GOOGLE_PLAY);
+        }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: #2C3E50;
+            background: linear-gradient(135deg, #FFD6E8 0%, #FFF9C4 50%, #B3E5FC 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.97);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            padding: 32px 24px;
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+        }
+        .logo { width: 96px; height: 96px; border-radius: 20px; margin-bottom: 16px; }
+        h1 { font-size: 26px; color: #C2185B; margin-bottom: 4px; }
+        .tagline { font-size: 15px; color: #5D6D7E; font-weight: 600; margin-bottom: 24px; }
+        .stores { display: flex; flex-direction: column; gap: 12px; }
+        .store {
+            display: block;
+            padding: 14px 20px;
+            border-radius: 12px;
+            font-size: 17px;
+            font-weight: 700;
+            text-decoration: none;
+            background: #2C3E50;
+            color: #FFFFFF;
+        }
+        .store:hover, .store:focus { background: #1A252F; }
+        .store.soon {
+            background: #F2F4F4;
+            color: #5D6D7E;
+            border: 2px dashed #AAB7B8;
+        }
+        .note { margin-top: 20px; font-size: 14px; color: #5D6D7E; line-height: 1.5; }
+        .home { display: inline-block; margin-top: 16px; font-size: 14px; color: #C2185B; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <img class="logo" src="icon.png" alt="Forbidden Words">
+        <h1>Forbidden Words</h1>
+        <p class="tagline" data-i18n="tagline">The team word guessing party game</p>
+        <div class="stores">
+            <a class="store" id="app-store" href="https://apps.apple.com/app/id6753362401" data-i18n="appStore">Download on the App Store</a>
+            <a class="store soon" id="google-play" data-i18n="playSoon">Google Play: coming soon</a>
+        </div>
+        <p class="note" id="android-note" hidden data-i18n="androidNote">The Android version is coming soon to Google Play. Until then, one phone is enough to play: pass it around!</p>
+        <a class="home" href="../" data-i18n="home">About the game</a>
+    </main>
+    <script>
+        var TEXT = {
+            en: {
+                tagline: 'The team word guessing party game',
+                appStore: 'Download on the App Store',
+                play: 'Get it on Google Play',
+                playSoon: 'Google Play: coming soon',
+                androidNote: 'The Android version is coming soon to Google Play. Until then, one phone is enough to play: pass it around!',
+                home: 'About the game'
+            },
+            tr: {
+                tagline: 'Takımlarla oynanan kelime anlatma oyunu',
+                appStore: "App Store'dan indirin",
+                play: "Google Play'den edinin",
+                playSoon: 'Google Play: yakında',
+                androidNote: 'Android sürümü yakında Google Play\'de. O zamana kadar oynamak için tek telefon yeter: elden ele dolaştırın!',
+                home: 'Oyun hakkında'
+            },
+            es: {
+                tagline: 'El juego de adivinar palabras por equipos',
+                appStore: 'Descargar en el App Store',
+                play: 'Disponible en Google Play',
+                playSoon: 'Google Play: próximamente',
+                androidNote: 'La versión para Android llegará pronto a Google Play. Mientras tanto, basta con un teléfono para jugar: ¡pásalo de mano en mano!',
+                home: 'Sobre el juego'
+            },
+            fr: {
+                tagline: 'Le jeu de mots à deviner en équipe',
+                appStore: "Télécharger dans l'App Store",
+                play: 'Disponible sur Google Play',
+                playSoon: 'Google Play : bientôt disponible',
+                androidNote: "La version Android arrive bientôt sur Google Play. En attendant, un seul téléphone suffit pour jouer : faites-le passer !",
+                home: 'À propos du jeu'
+            },
+            de: {
+                tagline: 'Das Wörter-Erklärspiel für Teams',
+                appStore: 'Laden im App Store',
+                play: 'Jetzt bei Google Play',
+                playSoon: 'Google Play: demnächst',
+                androidNote: 'Die Android-Version kommt bald zu Google Play. Bis dahin reicht ein Handy zum Spielen: einfach weitergeben!',
+                home: 'Über das Spiel'
+            }
+        };
+        var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+        var t = TEXT[lang] || TEXT.en;
+        document.documentElement.lang = TEXT[lang] ? lang : 'en';
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            el.textContent = t[el.getAttribute('data-i18n')];
+        });
+        var play = document.getElementById('google-play');
+        if (PLAY_PUBLIC) {
+            play.textContent = t.play;
+            play.href = GOOGLE_PLAY;
+            play.classList.remove('soon');
+        } else if (isAndroid) {
+            document.getElementById('android-note').hidden = false;
+        }
+    </script>
+</body>
+</html>
